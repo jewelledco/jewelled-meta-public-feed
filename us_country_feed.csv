@@ -38,12 +38,12 @@ id,override,availability,price,link
 43756241420351,US,in stock,225.00 USD,https://us.jewelledco.com/products/amalfi?variant=46682502987972
 43756243910719,US,in stock,150.00 USD,https://us.jewelledco.com/products/estelle?variant=46682502955204
 43756246499391,US,in stock,450.00 USD,https://us.jewelledco.com/products/capri?variant=46682502922436
-43756248629311,US,in stock,101.00 USD,https://au.jewelledco.com/products/sienna?variant=43756248629311
+43756248629311,US,in stock,100.00 USD,https://au.jewelledco.com/products/sienna?variant=43756248629311
 43756251349055,US,in stock,450.00 USD,https://us.jewelledco.com/products/valentina?variant=46682502856900
-43756254199871,US,in stock,101.00 USD,https://au.jewelledco.com/products/verte-noire?variant=43756254199871
+43756254199871,US,in stock,100.00 USD,https://au.jewelledco.com/products/verte-noire?variant=43756254199871
 43756265242687,US,in stock,114.00 USD,https://au.jewelledco.com/products/valenna?variant=43756265242687
 43756269240383,US,in stock,114.00 USD,https://au.jewelledco.com/products/ember?variant=43756269240383
-43767741939775,US,in stock,101.00 USD,https://au.jewelledco.com/products/valencia?variant=43767741939775
+43767741939775,US,in stock,100.00 USD,https://au.jewelledco.com/products/valencia?variant=43767741939775
 43772308291647,US,in stock,250.00 USD,https://us.jewelledco.com/products/merissa?variant=46682502365380
 43772317433919,US,in stock,250.00 USD,https://us.jewelledco.com/products/nerissa?variant=46682502332612
 43772323168319,US,out of stock,160.00 USD,https://us.jewelledco.com/products/nina?variant=46682502299844
@@ -56,5 +56,5 @@ id,override,availability,price,link
 43797822734399,US,out of stock,150.00 USD,https://us.jewelledco.com/products/valenna?variant=46682502693060
 43800376082495,US,in stock,297.00 USD,https://us.jewelledco.com/products/avani?variant=46682503774404
 43800376115263,US,in stock,208.00 USD,https://au.jewelledco.com/products/avani?variant=43800376115263
-43801594495039,US,in stock,215.00 USD,https://au.jewelledco.com/products/prisma?variant=43801594495039
-43801594527807,US,in stock,215.00 USD,https://au.jewelledco.com/products/prisma?variant=43801594527807
+43801594495039,US,in stock,214.00 USD,https://au.jewelledco.com/products/prisma?variant=43801594495039
+43801594527807,US,in stock,214.00 USD,https://au.jewelledco.com/products/prisma?variant=43801594527807
